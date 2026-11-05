@@ -1,11 +1,4 @@
 [The List]
-! Version: 1
-! Title: The List
-! Description: Block Block Block
-! Syntax: The List Block
-! Entries: 612710
-! Homepage: http://192.168.31.33:8000/the_filter.txt
-! Last modified: 2026-03-17T15:05:32+0000
 ||00000000000000000.weebly.com^
 ||000000000000000.info^
 ||0000000000000.com^
